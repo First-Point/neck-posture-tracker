@@ -4,7 +4,7 @@
 
 Neck Posture Tracker is a real-time neck posture app for iPhone and iPad developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). It reads head-motion data from compatible AirPods and gives you a gentle nudge when your head drifts forward, so sitting tall can become a habit while you work, study or game. Motion data is processed on the device.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/neck-posture-tracker/id6776663331)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/neck-posture-tracker/id6776663331?pt=127606142&ct=github-neck-posture-tracker-readme&mt=8)
 
 > This repository holds the public product documentation for Neck Posture Tracker.
 
@@ -17,7 +17,7 @@ Neck Posture Tracker is a real-time neck posture app for iPhone and iPad develop
 | Works with | AirPods Pro, AirPods Max, AirPods 4 and AirPods (3rd generation) |
 | Price | Free to download, with an optional Pro subscription or Lifetime purchase |
 | Category | Health & Fitness |
-| Website | https://firstpoint.com.tr/apps/neck-posture |
+| Website | [https://firstpoint.com.tr/apps/neck-posture](https://firstpoint.com.tr/apps/neck-posture?utm_source=github&utm_medium=readme&utm_campaign=neck-posture-tracker) |
 | Privacy policy | https://firstpoint.com.tr/neck-posture/privacy-policy.html |
 | Terms | https://firstpoint.com.tr/neck-posture/terms-of-service.html |
 | Accessibility | https://firstpoint.com.tr/apps/neck-posture/accessibility |
@@ -50,7 +50,7 @@ Live tracking, calibration, slouch alerts, the posture score, break reminders an
 **Is Neck Posture Tracker a medical device?**
 No. It is a wellness tool that helps you build better posture habits. It does not diagnose, treat or prevent any condition. If you have neck or back pain, talk to a healthcare professional.
 
-More questions are answered at https://firstpoint.com.tr/apps/neck-posture.
+More questions are answered at [https://firstpoint.com.tr/apps/neck-posture](https://firstpoint.com.tr/apps/neck-posture?utm_source=github&utm_medium=readme&utm_campaign=neck-posture-tracker).
 
 ## Screenshots
 
@@ -68,9 +68,9 @@ More questions are answered at https://firstpoint.com.tr/apps/neck-posture.
 
 ## Official links
 
-- Website: https://firstpoint.com.tr/apps/neck-posture
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/us/app/neck-posture-tracker/id6776663331
+- Website: [https://firstpoint.com.tr/apps/neck-posture](https://firstpoint.com.tr/apps/neck-posture?utm_source=github&utm_medium=readme&utm_campaign=neck-posture-tracker)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=neck-posture-tracker) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/us/app/neck-posture-tracker/id6776663331](https://apps.apple.com/us/app/neck-posture-tracker/id6776663331?pt=127606142&ct=github-neck-posture-tracker-readme&mt=8)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
